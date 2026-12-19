@@ -1,5 +1,4 @@
 AI-StudyMate
-AI-powered learning companion for PDF document Q&A, explanations, quizzes, flashcards and progress tracking.AI-StudyMate
 
 Document Q&A + Learning Companion
 
@@ -51,7 +50,7 @@ All answers must be based strictly on uploaded PDF documents. If information is 
 
 Final Goal
 
-To develop a complete AI-powered learning companion that helps students understand, practise, and revise their study materials.
+To develop an AI-powered learning companion that helps students understand, practise, and revise their study materials.
 
 ---
 
