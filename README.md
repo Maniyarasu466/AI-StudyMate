@@ -1,57 +1,102 @@
-AI-StudyMate
+# 🤖 AI StudyMate – Smart Learning Companion
 
-Document Q&A + Learning Companion
+### Learn Smarter | Practice Better | Achieve More
 
-AI-StudyMate is an AI-powered learning web application that helps students learn from their own PDF study materials.
+AI StudyMate is an intelligent learning companion developed using Python and Streamlit. It helps students learn from PDF study materials through document-based question answering, summaries, quizzes, flashcards and progress tracking.
 
-Project Objectives
+## 🚀 Features
 
-- Upload and process PDF documents.
-- Extract text with page numbers.
-- Ask questions and receive document-based answers.
-- Generate simple explanations and summaries.
-- Create quizzes and revision flashcards.
-- Track quiz scores and identify weak topics.
+- 📚 **PDF Upload:** Upload and extract text from study PDFs.
+- 💬 **Chat Q&A:** Ask questions based on uploaded learning materials.
+- 📝 **Smart Summary:** Generate simple summaries from PDF content.
+- 🧠 **Quiz Generator:** Generate practice questions with answers and explanations.
+- 🎴 **Flashcards:** Create learning flashcards from study materials.
+- 📅 **Study Plan:** Organize daily learning activities.
+- ⏱️ **Study Timer:** Manage study sessions.
+- 📊 **Progress Dashboard:** View quiz performance and learning history.
+- 💾 **SQLite Database:** Store quiz scores and progress history.
+- 🎨 **Animated Interface:** Interactive welcome section and dashboard.
 
-Core Modules
-
-1. PDF Document Processing
-2. Source-Backed Q&A
-3. Explanations and Summaries
-4. Quizzes and Flashcards
-5. Learning Progress Tracking
-6. Grounded Responses
-
-Technology Stack
+## 🛠️ Technologies Used
 
 - Python
 - Streamlit
-- PyMuPDF
-- Embedding Model
-- ChromaDB
-- LLM API
 - SQLite
+- PyMuPDF
+- HTML and CSS
+- Python-based text processing
 
-Project Type
+## 📂 Project Structure
 
-Individual Project
+```text
+AI-StudyMate/
+│
+├── src/
+│   ├── app.py
+│   ├── modules/
+│   │   ├── pdf_processor.py
+│   │   ├── chat.py
+│   │   ├── summarizer.py
+│   │   ├── quiz.py
+│   │   ├── flashcards.py
+│   │   ├── study_plan.py
+│   │   ├── timer.py
+│   │   └── progress.py
+│   └── database/
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-Developer
+## ⚙️ Installation and Setup
 
-Maniyarasu E
+1. Clone the repository:
 
-Project Status
+```bash
+git clone https://github.com/Maniyarasu466/AI-StudyMate.git
+```
 
-Planning and Design Phase
+2. Open the project folder:
 
-Important Rule
+```bash
+cd AI-StudyMate
+```
 
-All answers must be based strictly on uploaded PDF documents. If information is unavailable, the application must clearly state that it cannot find the answer.
+3. Install dependencies:
 
-Final Goal
+```bash
+pip install -r requirements.txt
+```
 
-To develop an AI-powered learning companion that helps students understand, practise, and revise their study materials.
+4. Run the application:
+
+```bash
+streamlit run src/app.py
+```
+
+5. Open the local Streamlit URL in your browser.
+
+## 🔐 API Requirements
+
+The current application uses local Python-based processing and does not require a paid Gemini API key.
+
+## 🎯 Project Objective
+
+The main objective is to make studying easier, more interactive and organized by converting PDF learning materials into useful study resources.
+
+## 👨‍💻 Developer
+
+**Maniyarasu Arul E**
+
+Individual Project | AI StudyMate
+
+Developed as part of the DevNest internship learning project.
+
+## 🔗 GitHub Repository
+
+[AI StudyMate – GitHub](https://github.com/Maniyarasu466/AI-StudyMate/tree/frontend-upload)
 
 ---
 
-DevNest Gen AI Internship Project
+*Learn Smarter. Practice Better. Achieve More.* 🚀
